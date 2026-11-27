@@ -76,6 +76,8 @@ or causal/predictive conclusions are asserted.
 
 ## Reproduce and inspect
 
+Start from the root of this repository with Python 3.10 or later. Use the frozen inputs in `data/` and the poster builder in `scripts/` to regenerate the figures and presentation in `docs/`. The validator checks the data joins and recomputes the reported means. This reproduction path uses the saved BART scores. The original Colab notebook documents the earlier classification workflow, and the Threat-only scorer covers the separate calendar-time analysis.
+
 **Opening-period before/on/after comparison.** The large poster figure uses
 the same event-date/window method and 130-post analysis population as the six
 smaller charts. It compares starts in February 28–March 13 (10 selected dates,
@@ -153,9 +155,11 @@ non-event control. Source record 625182 still has inconsistent low/best/high
 bounds; values are retained as supplied and its multi-day totals do not enter
 same-day fatality comparisons. The original legacy model revision is not pinned.
 
-Poster due **November 25, 2026, 11:59 p.m.**; presentation **November 30**; final
+Poster due **November 28, 2026, 11:59 p.m. Eastern**; presentation **November 30**; final
 repository **December 6**, according to the [course project page](https://courseweb.site/dsa495-2026/project.html).
 This update does not submit work through Canvas.
+
+**AI-use update, November 27.** Codex reviewed the repository documentation against the Canvas assignment and course rubric, clarified how to reproduce the poster from the saved scores, and corrected the poster deadline against Canvas. This documentation review added no new model results.
 
 **AI-use update, November 3.** Sean directed the project and final data freeze.
 Codex retrieved the official release and a size-bounded, checksum-verified public
